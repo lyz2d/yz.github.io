@@ -1,14 +1,14 @@
 [site]
 title = "Yanze (Youngzee) Liu"
 description = "PhD student at Worcester Polytechnic Institute (WPI)."
-favicon = "/yz.github.io/favicon.svg"
+favicon = "/favicon.svg"
 last_updated = "Jan 18, 2026"
 
 [author]
 name = "Yanze (Youngzee) Liu"
 title = "PhD Student"
 institution = "Robotics Engineering, Worcester Polytechnic Institute"
-avatar = "/yz.github.io/bio.png"
+avatar = "/bio.png"
 
 [social]
 # Contact information (leave blank or delete to hide)
