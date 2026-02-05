@@ -1,0 +1,17 @@
+type = "card"
+title = "Students"
+description = "Master students I am currently collaborating with."
+
+[[items]]
+title = "Laasya Kodandaramu"
+subtitle = "Master Student at RBE"
+date = "2024"
+content = "Working on the certified safety based on HJ reachability for the quadrotors. "
+link = "https://acp-lab.github.io/acplab-web/author/laasya-kodandaramu/"
+
+[[items]]
+title = "Yaşar İdikut"
+subtitle = "Master Student at RBE"
+date = "2025"
+content = "Working on the high-order CBF for the quadcopter safety."
+link = "https://acp-lab.github.io/acplab-web/author/yasar-idikut/"

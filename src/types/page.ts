@@ -1,5 +1,5 @@
 export interface BasePageConfig {
-    type: 'about' | 'publication' | 'card' | 'text';
+    type: 'about' | 'publication' | 'card' | 'text' | 'gallery' | 'blog';
     title: string;
     description?: string;
 }
@@ -27,4 +27,31 @@ export interface CardItem {
 export interface CardPageConfig extends BasePageConfig {
     type: 'card';
     items: CardItem[];
+}
+
+export interface GalleryImage {
+    src: string;
+    alt?: string;
+    title?: string;
+    description?: string;
+}
+
+export interface GalleryPageConfig extends BasePageConfig {
+    type: 'gallery';
+    images: GalleryImage[];
+}
+
+export interface BlogPost {
+    slug: string;
+    title: string;
+    date?: string;
+    category?: string;
+    excerpt?: string;
+    tags?: string[];
+    source: string;
+}
+
+export interface BlogPageConfig extends BasePageConfig {
+    type: 'blog';
+    posts: BlogPost[];
 }

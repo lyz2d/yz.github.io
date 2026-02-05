@@ -1,0 +1,57 @@
+type = "gallery"
+title = "Gallery"
+description = "Cheers! To our very best of time."
+
+[[images]]
+src = "/gallery/bio.png"
+title = "Zurich"
+description = "A beautiful city with bunch of memories."
+alt = "Photo 1"
+
+[[images]]
+src = "/gallery/night.png"
+title = "The night by Lake Mendota"
+description = "To those lonely days."
+alt = "Photo 2"
+
+[[images]]
+src = "/gallery/old.png"
+title = "Friends"
+description = "There will always be those few souls who walk beside you through the bright, fleeting season of youth."
+alt = "Photo 3"
+
+[[images]]
+src = "/gallery/city.png"
+title = "Downtown Zurich"
+description = "What a beautiful plaza!"
+alt = "Photo 4"
+
+[[images]]
+src = "/gallery/18.png"
+title = "18"
+description = "The adventure starts that year."
+alt = "Photo 5"
+
+[[images]]
+src = "/gallery/manchester.png"
+title = "Manchester by the sea"
+description = "From here, sorrow flows into the sea and finds its end."
+alt = "Photo 6"
+
+[[images]]
+src = "/gallery/travel.png"
+title = "The midsummer travelling"
+description = "When you go out to have fun with your buddy back to undergrad."
+alt = "Photo 7"
+
+[[images]]
+src = "/gallery/squirrel.png"
+title = "The squirrel in CA"
+description = "What's your wish?"
+alt = "Photo 8"
+
+[[images]]
+src = "/gallery/squirrel.png"
+title = "The squirrel in CA"
+description = "What's your wish?"
+alt = "Photo 9"

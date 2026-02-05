@@ -1,0 +1,22 @@
+type = "blog"
+title = "Blog"
+description = "Thoughts, tutorials, and reflections on my research and life."
+
+[[posts]]
+slug = "first-post"
+title = "My First Blog Post"
+date = "2026-02-04"
+category = "Introduction"
+excerpt = "Welcome to my blog! Here I'll share insights from my research, tutorials, and personal adventure."
+tags = ["Introduction", "Personal"]
+source = "blog/first-post.md"
+
+[[posts]]
+slug = "deep-learning-basics"
+title = "Control theory - a high school physics perspective"
+date = "2026-01-15"
+category = "Tutorial"
+excerpt = "From the perspective of high school physics, what is automatic control and why do we need it?"
+tags = ["Control theory", "Tutorial", "High school"]
+source = "blog/control_tutorial.md"
+

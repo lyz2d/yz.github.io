@@ -239,3 +239,15 @@ body {
   /* Soften card borders in dark mode only */
   border-color: rgba(148, 163, 184, 0.24);
 }
+
+/* KaTeX math display centering */
+.katex-display {
+  display: block;
+  margin: 1.5em 0;
+  text-align: center;
+}
+
+.katex-display > .katex {
+  display: inline-block;
+  text-align: initial;
+}

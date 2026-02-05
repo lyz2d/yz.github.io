@@ -5,11 +5,17 @@ import { parseBibTeX } from '@/lib/bibtexParser';
 import PublicationsList from '@/components/publications/PublicationsList';
 import TextPage from '@/components/pages/TextPage';
 import CardPage from '@/components/pages/CardPage';
+import GalleryPage from '@/components/pages/GalleryPage';
+import BlogPage from '@/components/pages/BlogPage';
+import BlogPostPage from '@/components/pages/BlogPostPage';
 import {
     BasePageConfig,
     PublicationPageConfig,
     TextPageConfig,
-    CardPageConfig
+    CardPageConfig,
+    GalleryPageConfig,
+    BlogPageConfig,
+    BlogPost
 } from '@/types/page';
 
 import { Metadata } from 'next';
@@ -55,6 +61,12 @@ export default async function DynamicPage({ params }: { params: Promise<{ slug: 
             )}
             {pageConfig.type === 'card' && (
                 <CardPage config={pageConfig as CardPageConfig} />
+            )}
+            {pageConfig.type === 'gallery' && (
+                <GalleryPage config={pageConfig as GalleryPageConfig} />
+            )}
+            {pageConfig.type === 'blog' && (
+                <BlogPage config={pageConfig as BlogPageConfig} />
             )}
         </div>
     );
