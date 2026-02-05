@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { BlogPageConfig, BlogPost } from '@/types/page';
+import { BlogPageConfig } from '@/types/page';
 import Link from 'next/link';
 import { Calendar, Tag } from 'lucide-react';
 

@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { getPageConfig, getMarkdownContent } from '@/lib/content';
 import BlogPostPage from '@/components/pages/BlogPostPage';
-import { BlogPageConfig, BlogPost } from '@/types/page';
+import { BlogPageConfig } from '@/types/page';
 import { Metadata } from 'next';
 
 export function generateStaticParams() {

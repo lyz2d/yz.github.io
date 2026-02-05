@@ -7,15 +7,13 @@ import TextPage from '@/components/pages/TextPage';
 import CardPage from '@/components/pages/CardPage';
 import GalleryPage from '@/components/pages/GalleryPage';
 import BlogPage from '@/components/pages/BlogPage';
-import BlogPostPage from '@/components/pages/BlogPostPage';
 import {
     BasePageConfig,
     PublicationPageConfig,
     TextPageConfig,
     CardPageConfig,
     GalleryPageConfig,
-    BlogPageConfig,
-    BlogPost
+    BlogPageConfig
 } from '@/types/page';
 
 import { Metadata } from 'next';
