@@ -15,7 +15,7 @@ b. During my research journey and interactions with master students, I found tha
 
 c. When people are busy, they often lose track of time. I would like to create a personal history to document the journey and express the passion to this world. 
 
-## Welcome and have a seat in my local niche ☕️
+## Welcome to my local niche and please have a seat ☕️
 
 <img src="/gallery/light.jpg" alt="Example Image" width="400" />
 
