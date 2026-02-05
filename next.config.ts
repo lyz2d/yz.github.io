@@ -3,8 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: 'export',
   trailingSlash: true,
-  basePath: '/yz',
-  assetPrefix: '/yz',
+  basePath: '/yz.github.io',
+  assetPrefix: '/yz.github.io',
   images: {
     unoptimized: true,
   },
